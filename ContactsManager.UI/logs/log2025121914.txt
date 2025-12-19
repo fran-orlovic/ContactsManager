@@ -1,0 +1,195 @@
+2025-12-19 14:47:52.217 +01:00 [INF] User profile is available. Using 'C:\Users\Fran\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-19 14:47:53.755 +01:00 [INF] Now listening on: http://localhost:5151
+2025-12-19 14:47:54.217 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-19 14:47:54.226 +01:00 [INF] Hosting environment: Development
+2025-12-19 14:47:54.228 +01:00 [INF] Content root path: C:\Users\Fran\Desktop\dotnet\ContactsManagerSolution\ContactsManager.UI
+2025-12-19 14:48:43.527 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5151/ - null null
+2025-12-19 14:48:43.819 +01:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /
+2025-12-19 14:48:43.905 +01:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2025-12-19 14:48:45.655 +01:00 [INF] Route matched with {action = "Index", controller = "Persons"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2025-12-19 14:48:47.597 +01:00 [INF] Index action method of the PersonsController
+2025-12-19 14:48:47.777 +01:00 [INF] GetFilteredPersons of PersonsService
+2025-12-19 14:48:47.781 +01:00 [INF] GetAllPersons of PersonsRepository
+2025-12-19 14:48:52.417 +01:00 [INF] Executed DbCommand (110ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[TaxIdentificationNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2025-12-19 14:48:52.773 +01:00 [INF] GetSortedPersons of PersonsService
+2025-12-19 14:48:52.834 +01:00 [INF] Executing ViewResult, running view Index.
+2025-12-19 14:48:53.326 +01:00 [INF] Executed ViewResult - view Index executed in 507.8935ms.
+2025-12-19 14:48:53.334 +01:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI) in 7672.2218ms
+2025-12-19 14:48:53.338 +01:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2025-12-19 14:48:53.347 +01:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 19 Dec 2025 13:48:52 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+2025-12-19 14:48:53.373 +01:00 [INF] HTTP GET / responded 200 in 9581.7415 ms
+2025-12-19 14:48:53.423 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5151/ - 200 null text/html; charset=utf-8 9933.0073ms
+2025-12-19 14:48:53.708 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5151/StyleSheet.css - null null
+2025-12-19 14:48:53.762 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5151/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-19 14:48:53.788 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5151/_vs/browserLink - null null
+2025-12-19 14:48:53.826 +01:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /StyleSheet.css
+2025-12-19 14:48:53.849 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5151/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 87.2192ms
+2025-12-19 14:48:53.956 +01:00 [INF] Sending file. Request path: '/StyleSheet.css'. Physical path: 'C:\Users\Fran\Desktop\dotnet\ContactsManagerSolution\ContactsManager.UI\wwwroot\StyleSheet.css'
+2025-12-19 14:48:53.969 +01:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/css
+Date: Fri, 19 Dec 2025 13:48:53 GMT
+Server: Kestrel
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Sat, 04 Oct 2025 13:32:59 GMT
+Content-Length: 7961
+2025-12-19 14:48:53.988 +01:00 [INF] HTTP GET /StyleSheet.css responded 200 in 162.8012 ms
+2025-12-19 14:48:54.006 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5151/StyleSheet.css - 200 7961 text/css 300.3066ms
+2025-12-19 14:48:54.083 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5151/_vs/browserLink - 200 null text/javascript; charset=UTF-8 294.3479ms
+2025-12-19 14:49:02.795 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5151/Persons/PersonsPDF - null null
+2025-12-19 14:49:02.811 +01:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/PersonsPDF
+2025-12-19 14:49:02.817 +01:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.PersonsPDF (ContactsManager.UI)'
+2025-12-19 14:49:02.832 +01:00 [INF] Route matched with {action = "PersonsPDF", controller = "Persons"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PersonsPDF() on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2025-12-19 14:49:02.847 +01:00 [INF] GetAllPersons of PersonsService
+2025-12-19 14:49:02.849 +01:00 [INF] GetAllPersons of PersonsRepository
+2025-12-19 14:49:02.904 +01:00 [INF] Executed DbCommand (41ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[TaxIdentificationNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2025-12-19 14:49:07.333 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5151/StyleSheet.css - null null
+2025-12-19 14:49:07.368 +01:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /StyleSheet.css
+2025-12-19 14:49:07.436 +01:00 [INF] Sending file. Request path: '/StyleSheet.css'. Physical path: 'C:\Users\Fran\Desktop\dotnet\ContactsManagerSolution\ContactsManager.UI\wwwroot\StyleSheet.css'
+2025-12-19 14:49:07.446 +01:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/css
+Date: Fri, 19 Dec 2025 13:49:06 GMT
+Server: Kestrel
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Sat, 04 Oct 2025 13:32:59 GMT
+Content-Length: 7961
+2025-12-19 14:49:07.462 +01:00 [INF] HTTP GET /StyleSheet.css responded 200 in 94.9013 ms
+2025-12-19 14:49:07.493 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5151/StyleSheet.css - 200 7961 text/css 153.1444ms
+2025-12-19 14:49:09.604 +01:00 [INF] Executed action CRUDExample.Controllers.PersonsController.PersonsPDF (ContactsManager.UI) in 6763.4793ms
+2025-12-19 14:49:09.606 +01:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.PersonsPDF (ContactsManager.UI)'
+2025-12-19 14:49:09.608 +01:00 [INF] Response:
+StatusCode: 200
+Content-Type: application/pdf
+Date: Fri, 19 Dec 2025 13:49:09 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+2025-12-19 14:49:09.612 +01:00 [INF] HTTP GET /Persons/PersonsPDF responded 200 in 6800.4965 ms
+2025-12-19 14:49:09.617 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5151/Persons/PersonsPDF - 200 null application/pdf 6821.6711ms
+2025-12-19 14:49:19.693 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5151/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-19 14:49:19.700 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5151/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 7.1074ms
+2025-12-19 14:49:21.873 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5151/Persons/Create - null null
+2025-12-19 14:49:21.920 +01:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/Create
+2025-12-19 14:49:21.929 +01:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Create (ContactsManager.UI)'
+2025-12-19 14:49:21.939 +01:00 [INF] Route matched with {action = "Create", controller = "Persons"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create() on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2025-12-19 14:49:22.076 +01:00 [INF] Executed DbCommand (22ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[CountryID], [c].[CountryName]
+FROM [Countries] AS [c]
+2025-12-19 14:49:22.100 +01:00 [INF] Executing ViewResult, running view Create.
+2025-12-19 14:49:22.259 +01:00 [INF] Executed ViewResult - view Create executed in 165.1924ms.
+2025-12-19 14:49:22.261 +01:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Create (ContactsManager.UI) in 319.0066ms
+2025-12-19 14:49:22.265 +01:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Create (ContactsManager.UI)'
+2025-12-19 14:49:22.268 +01:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 19 Dec 2025 13:49:22 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+Transfer-Encoding: chunked
+X-Frame-Options: [Redacted]
+2025-12-19 14:49:22.279 +01:00 [INF] HTTP GET /Persons/Create responded 200 in 358.8990 ms
+2025-12-19 14:49:22.285 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5151/Persons/Create - 200 null text/html; charset=utf-8 410.4169ms
+2025-12-19 14:49:22.310 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5151/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-19 14:49:22.325 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5151/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 15.3808ms
+2025-12-19 14:49:22.337 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5151/_vs/browserLink - null null
+2025-12-19 14:49:22.356 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5151/_vs/browserLink - 200 null text/javascript; charset=UTF-8 18.5208ms
+2025-12-19 14:49:32.884 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5151/Persons/Index - null null
+2025-12-19 14:49:32.891 +01:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/Index
+2025-12-19 14:49:32.899 +01:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2025-12-19 14:49:32.915 +01:00 [INF] Route matched with {action = "Index", controller = "Persons"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2025-12-19 14:49:32.921 +01:00 [INF] Index action method of the PersonsController
+2025-12-19 14:49:32.922 +01:00 [INF] GetFilteredPersons of PersonsService
+2025-12-19 14:49:32.924 +01:00 [INF] GetAllPersons of PersonsRepository
+2025-12-19 14:49:32.950 +01:00 [INF] Executed DbCommand (21ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[TaxIdentificationNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2025-12-19 14:49:32.958 +01:00 [INF] GetSortedPersons of PersonsService
+2025-12-19 14:49:32.962 +01:00 [INF] Executing ViewResult, running view Index.
+2025-12-19 14:49:32.968 +01:00 [INF] Executed ViewResult - view Index executed in 6.8733ms.
+2025-12-19 14:49:32.973 +01:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI) in 54.3761ms
+2025-12-19 14:49:33.032 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5151/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-19 14:49:33.065 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5151/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 32.6017ms
+2025-12-19 14:49:33.035 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5151/_vs/browserLink - null null
+2025-12-19 14:49:33.050 +01:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2025-12-19 14:49:33.081 +01:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 19 Dec 2025 13:49:32 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+2025-12-19 14:49:33.084 +01:00 [INF] HTTP GET /Persons/Index responded 200 in 192.5541 ms
+2025-12-19 14:49:33.087 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5151/Persons/Index - 200 null text/html; charset=utf-8 203.5676ms
+2025-12-19 14:49:33.088 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5151/_vs/browserLink - 200 null text/javascript; charset=UTF-8 52.9041ms
+2025-12-19 14:49:35.714 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5151/Persons/PersonsExcel - null null
+2025-12-19 14:49:35.728 +01:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/PersonsExcel
+2025-12-19 14:49:35.733 +01:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.PersonsExcel (ContactsManager.UI)'
+2025-12-19 14:49:35.742 +01:00 [INF] Route matched with {action = "PersonsExcel", controller = "Persons"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PersonsExcel() on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2025-12-19 14:49:38.765 +01:00 [INF] GetAllPersons of PersonsService
+2025-12-19 14:49:38.767 +01:00 [INF] GetAllPersons of PersonsRepository
+2025-12-19 14:49:38.805 +01:00 [INF] Executed DbCommand (35ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[TaxIdentificationNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2025-12-19 14:49:39.455 +01:00 [INF] Executing FileStreamResult, sending file with download name 'persons.xlsx' ...
+2025-12-19 14:49:39.470 +01:00 [INF] Executed action CRUDExample.Controllers.PersonsController.PersonsExcel (ContactsManager.UI) in 3723.2167ms
+2025-12-19 14:49:39.482 +01:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.PersonsExcel (ContactsManager.UI)'
+2025-12-19 14:49:39.485 +01:00 [INF] Response:
+StatusCode: 200
+Content-Type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+Date: Fri, 19 Dec 2025 13:49:39 GMT
+Server: Kestrel
+Content-Length: 4899
+Content-Disposition: attachment; filename=persons.xlsx; filename*=UTF-8''persons.xlsx
+2025-12-19 14:49:39.487 +01:00 [INF] HTTP GET /Persons/PersonsExcel responded 200 in 3759.6016 ms
+2025-12-19 14:49:39.495 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5151/Persons/PersonsExcel - 200 4899 application/vnd.openxmlformats-officedocument.spreadsheetml.sheet 3781.8492ms
